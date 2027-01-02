@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-ZA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISCEFE — Wear the statement</title>
+<meta name="description" content="ISCEFE streetwear. The City Edit and The Signature Edit.">
+<link rel="icon" href="https://iscefe.lovable.app/__l5e/assets-v1/598390d7-1b35-4c33-badb-2a468ca0ab02/iscefe-mark.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Familjen+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0b0b;--paper:#f6f5f2;--red:#c80f1a;--green:#0d7a3d;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 17px/1.55 "Familjen Grotesk",sans-serif;overflow-x:hidden}
+::selection{background:var(--red);color:#fff}a{color:inherit}:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+h1,h2,h3,.big{font-family:"Big Shoulders Display",sans-serif;font-weight:900;text-transform:uppercase;line-height:.9;margin:0;text-wrap:balance}
+nav{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;background:var(--ink)}
+nav .big{font-size:2rem}nav a{text-decoration:none;font-weight:600}
+.hero{overflow:hidden;position:relative;min-height:88svh;display:flex;align-items:flex-end;padding:40px 5vw;background:var(--red)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#000c)}
+.hero div{position:relative;z-index:1;color:#fff}
+h1{font-size:clamp(3.4rem,14vw,6rem);max-width:12ch}h2{font-size:clamp(3rem,11vw,6rem);margin-bottom:24px}h3{font-size:2.6rem;margin-top:16px}
+.btn,button{display:inline-block;border:0;background:var(--paper);color:var(--ink);padding:15px 30px;font:600 1rem "Familjen Grotesk",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover,button:hover{background:var(--green);color:#fff}
+.tape{background:var(--red);color:#fff;padding:12px 0;white-space:nowrap;overflow:hidden;transform:rotate(-2deg) scale(1.03);font-size:2rem}
+.tape span{display:inline-block;animation:run 18s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tape span{animation:none}}
+section{padding:90px 5vw}img{display:block;width:100%}
+.drop{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.drop article:nth-child(2){margin-top:clamp(0px,8vw,110px)}
+.manifesto{background:var(--paper);color:var(--ink);display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
+.manifesto p{font-size:1.3rem;max-width:32ch}
+#order{background:var(--green);color:#fff}form{max-width:520px}
+label{display:block;font-weight:600}input,select{display:block;width:100%;margin:6px 0 16px;padding:14px;font:inherit;border:0;background:#fff;color:#111}
+footer{padding:60px 5vw}footer .big{font-size:clamp(5rem,26vw,19rem)}
+</style><style>
+@media(prefers-reduced-motion:no-preference){
+h1{animation:slam .9s cubic-bezier(.16,1,.3,1) both}
+.hero p,.hero .btn{animation:up .8s .5s both}
+@keyframes slam{from{opacity:0;transform:scale(1.8) translateY(40px);filter:blur(12px)}}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+.rv{opacity:0;transform:translateY(80px) rotate(3deg);transition:opacity .7s,transform .9s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+.drop article img{transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.drop article:hover img,.drop article:active img{transform:scale(1.05) rotate(-2deg)}
+.manifesto img{animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-22px) rotate(2deg)}}
+.btn,button{transition:transform .2s,background .2s,color .2s}
+.btn:active,button:active{transform:scale(.93)}
+footer .big{animation:wave 4s ease-in-out infinite alternate;width:max-content}
+@keyframes wave{to{transform:translateX(12vw);color:var(--red)}}
+}
+.bar{position:fixed;top:0;left:0;height:4px;width:100%;background:var(--green);transform-origin:left;transform:scaleX(0);z-index:3}
+</style><style>
+section{position:relative}
+.hero{border-radius:0 0 50% 50%/0 0 60px 60px}
+.btn,button{border-radius:99px}
+.drop article img,.manifesto img{border-radius:28px}
+input,select{border-radius:14px}
+.manifesto,#order{border-radius:60px 60px 0 0}
+#drop{isolation:isolate;overflow:hidden}
+#drop:before,#drop:after{content:"";position:absolute;z-index:-1;width:45vw;aspect-ratio:1;border-radius:42% 58% 63% 37%/45% 40% 60% 55%;background:var(--red);opacity:.3;top:5%;right:-15vw}
+#drop:after{background:var(--green);top:auto;right:auto;bottom:-5%;left:-15vw}
+@media(prefers-reduced-motion:no-preference){#drop:before,#drop:after{animation:blob 16s linear infinite}@keyframes blob{to{transform:rotate(360deg)}}}
+@media(min-width:900px){
+.drop,.manifesto{max-width:1200px;margin-inline:auto;gap:64px}
+.manifesto{max-width:none;padding-inline:max(5vw,calc((100% - 1200px)/2))}
+.hero{min-height:calc(100svh - 70px)}
+#order{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+}
+</style><style>
+.drop article{padding:14px;border-radius:36px;border:1px solid #ffffff26;background:radial-gradient(320px at var(--x,50%) var(--y,0%),#ffffff24,transparent 70%)}
+.drop article.in,.drop article{transform-style:preserve-3d}
+.drop article.tilt{transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .1s}
+.btn,button{position:relative;overflow:hidden}
+.btn:after,button:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#c80f1a55 50%,transparent 65%);transform:translateX(-100%)}
+nav{backdrop-filter:blur(12px);background:#0d0b0bcc}
+@media(prefers-reduced-motion:no-preference){.btn:after,button:after{animation:shine 3s infinite}@keyframes shine{60%,100%{transform:translateX(100%)}}}
+</style></head><body>
+<nav><a class="big" href="index.html">ISCEFE</a><a href="shop.html">Shop</a><a href="story.html">Story</a></nav>
+<section style="max-width:760px;margin:auto"><h2>Privacy policy</h2>
+<p>Last updated 1 January 2027. This explains how ISCEFE handles your personal information under the Protection of Personal Information Act (POPIA).</p>
+<h3>What we collect</h3><p>When you order: your name, city or place, WhatsApp number, and the item and size you want. If you call, message or email us, we also receive what you send.</p>
+<h3>Why</h3><p>Only to process your order, contact you about it and answer you. Giving these details is voluntary, but we can’t process an order without them. We don’t sell them or use them for marketing without your permission.</p>
+<h3>Who else handles it</h3><p>Netlify hosts this site and stores order forms. Our pages also load fonts from Google and media from Lovable, which can see technical details such as your IP address. WhatsApp and email providers handle messages you send us. Some of these companies are outside South Africa.</p>
+<h3>How long we keep it</h3><p>Up to 12 months after your order, unless the law requires longer.</p>
+<h3>Your rights</h3><p>You can ask to see, correct or delete your information, or object to how we use it. Contact us at <a href="mailto:balekemahamba16@gmail.com">balekemahamba16@gmail.com</a> or <a href="tel:+27679762685">+27 67 976 2685</a>.</p>
+<p>You can also complain to the Information Regulator: <a href="https://inforegulator.org.za/complaints/">inforegulator.org.za</a>, enquiries@inforegulator.org.za, 010 023 5200.</p></section>
+<footer><div class="big">ISCEFE</div><p><a href="mailto:balekemahamba16@gmail.com">balekemahamba16@gmail.com</a><br><a href="tel:+27679762685">+27 67 976 2685</a> · <a href="https://wa.me/27679762685">WhatsApp</a><br>© 2027 ISCEFE · <a href="privacy.html">Privacy policy</a></p></footer>
+<div class="bar"></div><script>
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!calm&&'IntersectionObserver'in window){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('section h2,.drop article,.manifesto p,.manifesto img,form').forEach(el=>{
+const t=el.matches('.manifesto img')?el.parentNode.appendChild(document.createElement('div')):null;
+if(t){t.appendChild(el);el=t}
+el.classList.add('rv');io.observe(el)});
+}
+const pick=new URLSearchParams(location.search).get('piece'),sel=document.getElementById('piece');if(pick&&sel)sel.value=pick;
+const bar=document.querySelector('.bar'),vid=document.querySelector('.hero video');
+addEventListener('scroll',()=>{
+bar.style.transform='scaleX('+scrollY/(document.documentElement.scrollHeight-innerHeight)+')';
+if(!calm&&vid)vid.style.transform='translateY('+Math.min(scrollY,innerHeight)*.25+'px)';
+},{passive:true});
+</script><script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.drop article').forEach(c=>{
+c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+c.style.setProperty('--x',x*100+'%');c.style.setProperty('--y',y*100+'%');c.style.setProperty('--rx',(.5-y)*8+'deg');c.style.setProperty('--ry',(x-.5)*8+'deg');c.classList.add('tilt')});
+c.addEventListener('pointerleave',()=>c.classList.remove('tilt'));});
+</script></body></html>
